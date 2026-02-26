@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Dattilo Pizzeria</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="menu-container">
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="propos.html">A propos</a>
+            <a href="menu.html" class="active">Menu</a>
+        </nav>
+
+        <header class="menu-header">
+
+            <div class="header-center">
+                <img src="images/logo.png" alt="Logo Dattilo" class="logo">
+                <h1>Dattilo Pizzeria</h1>
+                <p class="subtitle">1763 Granges-paccot</p>
+            </div>
+
+        </header>
+        <section>
+            <h3 class="section-title">Pizza à la carte</h3>
+
+            <div class="pizza-grid">
+
+                <div class="card">
+                    <img src="images/margherita.png" alt="Margherita" class="pizza-img">
+                    <h4>Margherita</h4>
+                    <p>Tomate, mozzarella, basilic frais, huile d'olive.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/regina.png" alt="Regina" class="pizza-img">
+                    <h4>Regina</h4>
+                    <p>Tomate, mozzarella, jambon, champignons.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/napolitaine.png" alt="Napolitaine" class="pizza-img">
+                    <h4>Napolitaine</h4>
+                    <p>Tomate, mozzarella, anchois, câpres, olives.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/calzone.jpg" alt="Calzone" class="pizza-img">
+                    <h4>Calzone</h4>
+                    <p>Pizza repliée (jambon, œuf, fromage).</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/nana.jpg" alt="Nana" class="pizza-img">
+                    <h4>Nana</h4>
+                    <p>Crème de pistache, mortadelle, burrata, copeau de parmesan</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3 class="section-title">Une petite envie sucrée</h3>
+
+            <div class="pizza-grid">
+
+                <div class="card">
+                    <img src="images/Nutella.png" alt="Nutella" class="pizza-img">
+                    <h4>Nutella</h4>
+                    <p>Nutella, noisettes concassées</p>
+                </div>
+                <div class="card">
+                    <img src="images/tiramisu.png" alt="Tiramisu" class="pizza-img">
+                    <h4>Tiramisu</h4>
+                    <p>Recette maison</p>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            © Dattilo Pizzeria
+        </footer>
+
+    </div>
+    <!-- Overlay fullscreen -->
+<div id="pizza-overlay">
+    <div class="overlay-content">
+        <img id="overlay-image" src="" alt="Pizza" />
+        <h4 id="overlay-title"></h4>
+        <p id="overlay-description"></p>
+        <p id="overlay-price"></p>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+
+</body>
+
+</html>
