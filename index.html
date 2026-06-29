@@ -4,74 +4,267 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pizzeria au Feu de Bois</title>
+    <title>Dattilo Pizzeria - Pizza au Feu de Bois | Granges-Paccot</title>
+    <meta name="description" content="Pizzeria artisanale au feu de bois à Granges-Paccot. Pizzas faites maison avec des ingrédients frais par le Chef Fabio.">
 
     <link rel="stylesheet" href="style.css">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/logo.png">
 </head>
 
 <body>
 
-    <div class="menu-container">
-
-        <nav>
-            <a href="index.html" class="active">Accueil</a>
-            <a href="propos.html">A propos</a>
-            <a href="menu.html">Menu</a>
-        </nav>
-
-        <header class="hero">
-
-            <div class="header-center">
-                <img src="images/logo.png" alt="Logo Dattilo" class="logo">
-                <h1>Dattilo Pizzeria</h1>
-                <p class="subtitle">1763 Granges-paccot</p>
-            </div>
-
-            <div class="hero-content">
-                <p>Des pizzas artisanales préparées avec passion et cuites au feu de bois.</p>
-            </div>
-
-        </header>
-
-        <section class="about">
-            <h2>Notre Concept</h2>
-            <p>
-                Nous préparons des pizzas artisanales avec des ingrédients frais,
-                une pâte maison et une cuisson traditionnelle au feu de bois.
-                Chaque pizza est faite selon l'envie des clients dans une ambiance conviviale.
-            </p>
-        </section>
-
-        <section class="gallery">
-            <h2>La pizzeria Dattilo en Image</h2>
-            <div class="gallery-grid">
-
-                <figure class="gallery-item">
-                    <img src="images/yannick.jpeg" alt="Yannick" class="photo">
-                    <figcaption>Un client satisfait</figcaption>
-                </figure>
-
-                <figure class="gallery-item">
-                    <img src="images/pizzaExemple.jpeg" alt="Pizza Exemple" class="photo">
-                    <figcaption>Toute chaude sortie du four à bois</figcaption>
-                </figure>
-
-                <figure class="gallery-item">
-                    <img src="images/pizzaNutellaExemple.jpeg" alt="Pizza Nutella Exemple" class="photo">
-                    <figcaption>Une petite envie de dessert ?</figcaption>
-                </figure>
-
-            </div>
-        </section>
-
-        <footer>
-            © Dattilo Pizzeria
-        </footer>
+    <!-- Loader -->
+    <div id="page-loader">
+        <div class="loader-pizza">
+            <svg viewBox="0 0 120 120" width="100" height="100">
+                <circle cx="60" cy="60" r="50" fill="#e8a83e" stroke="#c4872a" stroke-width="3"/>
+                <circle cx="40" cy="45" r="6" fill="#cc3333" opacity="0.9"/>
+                <circle cx="70" cy="40" r="5" fill="#cc3333" opacity="0.9"/>
+                <circle cx="55" cy="65" r="6" fill="#cc3333" opacity="0.9"/>
+                <circle cx="75" cy="62" r="5" fill="#cc3333" opacity="0.9"/>
+                <circle cx="38" cy="70" r="4" fill="#cc3333" opacity="0.9"/>
+                <ellipse cx="45" cy="52" rx="4" ry="3" fill="#5a8a3c" opacity="0.8"/>
+                <ellipse cx="65" cy="55" rx="3" ry="4" fill="#5a8a3c" opacity="0.8"/>
+                <ellipse cx="50" cy="38" rx="4" ry="3" fill="#5a8a3c" opacity="0.8"/>
+            </svg>
+        </div>
+        <p class="loader-text">Préparation en cours...</p>
     </div>
 
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <img src="images/logo.png" alt="Dattilo" width="45" height="45">
+                <span>Dattilo</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Accueil</a>
+                <a href="menu.html">Menu</a>
+                <a href="propos.html">Le Chef</a>
+                <a href="tel:+41000000000" class="nav-cta">Appeler</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html" class="active">Accueil</a>
+        <a href="menu.html">Menu</a>
+        <a href="propos.html">Le Chef</a>
+        <a href="tel:+41000000000" class="nav-cta">Appeler</a>
+    </div>
+
+    <!-- Hero Section with Oven Animation -->
+    <header class="hero" id="hero">
+        <div class="hero-flames">
+            <div class="flame flame-1"></div>
+            <div class="flame flame-2"></div>
+            <div class="flame flame-3"></div>
+            <div class="flame flame-4"></div>
+            <div class="flame flame-5"></div>
+        </div>
+
+        <div class="hero-content">
+            <img src="images/logo.png" alt="Logo Dattilo Pizzeria" class="hero-logo" loading="eager">
+            <h1 class="hero-title">
+                <span class="title-line">Dattilo</span>
+                <span class="title-line accent">Pizzeria</span>
+            </h1>
+            <p class="hero-subtitle">Cuisson au feu de bois depuis toujours</p>
+            <p class="hero-location">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                1763 Granges-Paccot
+            </p>
+        </div>
+
+        <!-- Oven Animation -->
+        <div class="oven-scene" id="oven-scene">
+            <div class="oven">
+                <div class="oven-body">
+                    <div class="oven-mouth">
+                        <div class="oven-fire">
+                            <div class="fire-particle fp1"></div>
+                            <div class="fire-particle fp2"></div>
+                            <div class="fire-particle fp3"></div>
+                        </div>
+                        <div class="pizza-in-oven" id="pizza-anim">
+                            <svg viewBox="0 0 120 120" width="80" height="80">
+                                <circle cx="60" cy="60" r="50" fill="#e8a83e" stroke="#c4872a" stroke-width="2"/>
+                                <circle cx="40" cy="45" r="6" fill="#cc3333"/>
+                                <circle cx="70" cy="40" r="5" fill="#cc3333"/>
+                                <circle cx="55" cy="65" r="6" fill="#cc3333"/>
+                                <circle cx="75" cy="62" r="5" fill="#cc3333"/>
+                                <ellipse cx="45" cy="52" rx="4" ry="3" fill="#5a8a3c"/>
+                                <ellipse cx="65" cy="55" rx="3" ry="4" fill="#5a8a3c"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="menu.html" class="hero-cta">
+            Découvrir le Menu
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Concept Section -->
+    <section class="section concept" id="concept">
+        <div class="section-inner">
+            <div class="section-badge reveal">Depuis toujours</div>
+            <h2 class="section-title reveal">Notre Concept</h2>
+            <div class="concept-grid">
+                <div class="concept-card reveal" style="--delay: 0.1s">
+                    <div class="concept-icon">
+                        <svg viewBox="0 0 64 64" width="48" height="48">
+                            <circle cx="32" cy="32" r="24" fill="none" stroke="#1db954" stroke-width="2"/>
+                            <path d="M32 16c-2 4-6 6-6 12a6 6 0 0012 0c0-6-4-8-6-12z" fill="#ff6b35"/>
+                        </svg>
+                    </div>
+                    <h3>Feu de Bois</h3>
+                    <p>Cuisson traditionnelle au four à bois pour une pâte croustillante et un goût incomparable.</p>
+                </div>
+                <div class="concept-card reveal" style="--delay: 0.2s">
+                    <div class="concept-icon">
+                        <svg viewBox="0 0 64 64" width="48" height="48">
+                            <circle cx="32" cy="32" r="24" fill="none" stroke="#1db954" stroke-width="2"/>
+                            <path d="M22 36c0-8 4-12 10-16 6 4 10 8 10 16" fill="none" stroke="#1db954" stroke-width="2"/>
+                            <circle cx="32" cy="30" r="3" fill="#1db954"/>
+                        </svg>
+                    </div>
+                    <h3>Ingrédients Frais</h3>
+                    <p>Des produits sélectionnés avec soin, de la mozzarella italienne aux légumes du marché.</p>
+                </div>
+                <div class="concept-card reveal" style="--delay: 0.3s">
+                    <div class="concept-icon">
+                        <svg viewBox="0 0 64 64" width="48" height="48">
+                            <circle cx="32" cy="32" r="24" fill="none" stroke="#1db954" stroke-width="2"/>
+                            <path d="M24 28h16M24 32h16M24 36h10" stroke="#1db954" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Sur Mesure</h3>
+                    <p>Chaque pizza est préparée selon vos envies dans une ambiance conviviale et familiale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+        <div class="section-inner">
+            <div class="section-badge reveal">En images</div>
+            <h2 class="section-title reveal">La Pizzeria Dattilo</h2>
+            <div class="gallery-grid">
+                <figure class="gallery-item reveal" style="--delay: 0.1s">
+                    <div class="gallery-img-wrap">
+                        <img src="images/yannick.jpeg" alt="Un client satisfait chez Dattilo Pizzeria" class="gallery-photo" loading="lazy">
+                    </div>
+                    <figcaption>Un client satisfait</figcaption>
+                </figure>
+                <figure class="gallery-item reveal" style="--delay: 0.2s">
+                    <div class="gallery-img-wrap">
+                        <img src="images/pizzaExemple.jpeg" alt="Pizza artisanale sortie du four à bois" class="gallery-photo" loading="lazy">
+                    </div>
+                    <figcaption>Toute chaude sortie du four à bois</figcaption>
+                </figure>
+                <figure class="gallery-item reveal" style="--delay: 0.3s">
+                    <div class="gallery-img-wrap">
+                        <img src="images/pizzaNutellaExemple.jpeg" alt="Pizza Nutella dessert" class="gallery-photo" loading="lazy">
+                    </div>
+                    <figcaption>Une petite envie de dessert ?</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section" id="cta">
+        <div class="section-inner">
+            <div class="cta-content reveal">
+                <h2>Une envie de pizza ?</h2>
+                <p>Passez nous voir ou appelez-nous pour commander</p>
+                <div class="cta-buttons">
+                    <a href="menu.html" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+                        Voir le Menu
+                    </a>
+                    <a href="tel:+41000000000" class="btn btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                        Appeler
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Info -->
+    <section class="section info-section" id="info">
+        <div class="section-inner">
+            <div class="info-grid">
+                <div class="info-card reveal" style="--delay: 0.1s">
+                    <div class="info-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1db954" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3>Horaires</h3>
+                    <p>Vendredi : 18h00 - 21h00</p>
+                    <p>Samedi : 18h00 - 21h00</p>
+                    <p class="info-note">Sur réservation uniquement</p>
+                </div>
+                <div class="info-card reveal" style="--delay: 0.2s">
+                    <div class="info-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1db954" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <h3>Adresse</h3>
+                    <p>1763 Granges-Paccot</p>
+                    <p>Fribourg, Suisse</p>
+                    <a href="https://maps.google.com/?q=Granges-Paccot+1763" target="_blank" rel="noopener" class="info-link">Itinéraire &rarr;</a>
+                </div>
+                <div class="info-card reveal" style="--delay: 0.3s">
+                    <div class="info-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1db954" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                    </div>
+                    <h3>Contact</h3>
+                    <p>Réservation par téléphone</p>
+                    <a href="tel:+41000000000" class="info-link">Appeler &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Dattilo" width="50" height="50">
+                <p>Dattilo Pizzeria</p>
+                <p class="footer-tagline">Pizza artisanale au feu de bois</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Accueil</a>
+                <a href="menu.html">Menu</a>
+                <a href="propos.html">Le Chef</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Dattilo Pizzeria - Granges-Paccot</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 
 </html>

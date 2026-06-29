@@ -4,80 +4,144 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A propos - Dattilo Pizzeria</title>
+    <title>Le Chef Fabio - Dattilo Pizzeria</title>
+    <meta name="description" content="Découvrez le Chef Fabio, passionné de pizza, de football et de Vespa. L'âme de Dattilo Pizzeria à Granges-Paccot.">
 
     <link rel="stylesheet" href="style.css">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/logo.png">
 </head>
 
 <body>
 
-    <div class="menu-container">
-
-        <!-- Navigation identique -->
-        <nav>
-            <a href="index.html">Accueil</a>
-            <a href="propos.html" class="active">A propos</a>
-            <a href="menu.html">Menu</a>
-        </nav>
-
-        <!-- Header identique -->
-        <header class="menu-header">
-            <div class="header-center">
-                <img src="images/logo.png" alt="Logo Dattilo" class="logo">
-                <h1>Dattilo Pizzeria</h1>
-                <p class="subtitle">1763 Granges-paccot</p>
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <img src="images/logo.png" alt="Dattilo" width="45" height="45">
+                <span>Dattilo</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="menu.html">Menu</a>
+                <a href="propos.html" class="active">Le Chef</a>
+                <a href="tel:+41000000000" class="nav-cta">Appeler</a>
             </div>
-        </header>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
 
-        <!-- Section A propos -->
-        <section>
-            <h3 class="section-title">Le Chef Fabio</h3>
-
-            <div class="pizza-grid">
-
-                <div class="card">
-                    <p>
-                        Fabio est un passionné de Football, de Pizza et de Vespa.
-                    </p>
-                    <p>
-                        Il adore sa famille et partage chaque jour son amour
-                        pour la cuisine italienne authentique.
-                    </p>
-                    <p>
-                        Doté d’un très grand sens de l’humour, il aime autant
-                        faire sourire ses clients que leur préparer des pizzas
-                        savoureuses et généreuses.
-                    </p>
-                </div>
-
-            </div>
-        </section>
-
-        <section class="gallery">
-            <h2>Fabio en action</h2>
-
-            <div class="gallery-grid">
-
-                <figure class="gallery-item">
-                    <video class="photo" controls>
-                        <source src="images/videoFabio.mp4" type="video/mp4">
-                        Votre navigateur ne supporte pas la lecture vidéo.
-                    </video>
-                    <figcaption>Le voila en pleine préparation au feu de bois</figcaption>
-                </figure>
-
-            </div>
-        </section>
-
-        <footer>
-            © Dattilo Pizzeria
-        </footer>
-
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html">Accueil</a>
+        <a href="menu.html">Menu</a>
+        <a href="propos.html" class="active">Le Chef</a>
+        <a href="tel:+41000000000" class="nav-cta">Appeler</a>
     </div>
 
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="page-header-content">
+            <h1 class="page-title reveal">Le Chef Fabio</h1>
+            <p class="page-subtitle reveal">L'âme et le cœur de Dattilo Pizzeria</p>
+        </div>
+    </header>
+
+    <!-- About Fabio -->
+    <section class="section about-section">
+        <div class="section-inner">
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <div class="section-badge">Le Pizzaiolo</div>
+                    <h2 class="section-title">Passionné & Authentique</h2>
+                    <p class="about-intro">Fabio est un passionné de Football, de Pizza et de Vespa.</p>
+                    <p>Il adore sa famille et partage chaque jour son amour pour la cuisine italienne authentique.</p>
+                    <p>Doté d'un très grand sens de l'humour, il aime autant faire sourire ses clients que leur préparer des pizzas savoureuses et généreuses.</p>
+
+                    <div class="about-traits">
+                        <div class="trait">
+                            <span class="trait-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1db954" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+                            </span>
+                            <span>Sens de l'humour</span>
+                        </div>
+                        <div class="trait">
+                            <span class="trait-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                            </span>
+                            <span>Amour de la famille</span>
+                        </div>
+                        <div class="trait">
+                            <span class="trait-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e8a83e" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </span>
+                            <span>Passion italienne</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="section video-section">
+        <div class="section-inner">
+            <div class="section-badge reveal">En action</div>
+            <h2 class="section-title reveal">Fabio au Four</h2>
+            <div class="video-wrapper reveal" style="--delay: 0.2s">
+                <video class="chef-video" controls preload="metadata" poster="images/pizzaExemple.jpeg">
+                    <source src="images/videoFabio.mp4" type="video/mp4">
+                    Votre navigateur ne supporte pas la lecture vidéo.
+                </video>
+                <p class="video-caption">Le voilà en pleine préparation au feu de bois</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-section">
+        <div class="section-inner">
+            <div class="cta-content reveal">
+                <h2>Venez rencontrer Fabio !</h2>
+                <p>Et goûter à ses pizzas faites avec passion</p>
+                <div class="cta-buttons">
+                    <a href="menu.html" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+                        Voir le Menu
+                    </a>
+                    <a href="tel:+41000000000" class="btn btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                        Réserver
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Dattilo" width="50" height="50">
+                <p>Dattilo Pizzeria</p>
+                <p class="footer-tagline">Pizza artisanale au feu de bois</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Accueil</a>
+                <a href="menu.html">Menu</a>
+                <a href="propos.html">Le Chef</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Dattilo Pizzeria - Granges-Paccot</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
