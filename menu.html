@@ -4,42 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>La Carte — Dattilo Pizzeria</title>
-    <meta name="description" content="Découvrez notre carte de pizzas artisanales cuites au feu de bois. Margherita, Regina, Calzone et plus encore.">
+    <meta name="description" content="Découvrez notre carte de pizzas artisanales cuites au feu de bois.">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="images/logo.png">
 </head>
 <body>
 
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"><div class="cursor-dot"></div></div>
+
 <!-- Nav -->
-<nav id="main-nav">
+<nav id="nav">
     <div class="nav-inner">
-        <a href="index.html" class="nav-logo">
-            <img src="images/logo.png" alt="Dattilo" width="44" height="44">
+        <a href="index.html" class="nav-brand">
+            <img src="images/logo.png" alt="Dattilo" width="40" height="40">
             <span>Dattilo</span>
         </a>
         <div class="nav-links">
             <a href="index.html">Accueil</a>
             <a href="menu.html" class="active">Carte</a>
             <a href="propos.html">Le Chef</a>
-            <a href="tel:+41000000000" class="nav-cta">Réserver</a>
         </div>
-        <button class="hamburger" id="hamburger" aria-label="Menu">
-            <span></span><span></span><span></span>
-        </button>
+        <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
     </div>
 </nav>
 
 <!-- Mobile Menu -->
-<div class="mobile-menu" id="mobile-menu">
-    <div class="mobile-menu-inner">
-        <a href="index.html">Accueil</a>
-        <a href="menu.html" class="active">Carte</a>
-        <a href="propos.html">Le Chef</a>
-        <div class="mobile-menu-footer">
-            <a href="tel:+41000000000" class="btn btn-gold">Réserver une table</a>
-            <p>1763 Granges-Paccot, Fribourg</p>
-        </div>
-    </div>
+<div class="mob-menu" id="mob-menu">
+    <a href="index.html">Accueil</a>
+    <a href="menu.html">Carte</a>
+    <a href="propos.html">Le Chef</a>
 </div>
 
 <!-- Page Header -->
@@ -160,13 +154,13 @@
 </section>
 
 <!-- CTA -->
-<section class="section section-cta">
+<section class="section cta-section">
     <div class="section-inner">
         <div class="cta-box reveal">
-            <h2>Prêt à commander ?</h2>
-            <p>Appelez-nous pour réserver votre pizza</p>
+            <h2 class="section-title">Envie d'une<br><em>Pizza ?</em></h2>
+            <p>Découvrez toutes nos créations artisanales</p>
             <div class="cta-btns">
-                <a href="tel:+41000000000" class="btn btn-gold">Appeler maintenant</a>
+                <a href="index.html" class="btn-gold">Retour à l'accueil</a>
             </div>
         </div>
     </div>
@@ -176,7 +170,7 @@
 <footer class="footer">
     <div class="footer-inner">
         <div class="footer-brand">
-            <img src="images/logo.png" alt="Dattilo" width="48" height="48">
+            <img src="images/logo.png" alt="Dattilo" width="44" height="44">
             <span>Dattilo Pizzeria</span>
         </div>
         <div class="footer-nav">
@@ -184,7 +178,7 @@
             <a href="menu.html">Carte</a>
             <a href="propos.html">Le Chef</a>
         </div>
-        <p class="footer-copy">&copy; 2025 Dattilo Pizzeria &mdash; Granges-Paccot</p>
+        <p class="footer-copy">&copy; 2025 Dattilo Pizzeria — Granges-Paccot</p>
     </div>
 </footer>
 
