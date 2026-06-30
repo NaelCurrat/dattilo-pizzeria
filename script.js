@@ -1,117 +1,91 @@
 document.addEventListener('DOMContentLoaded', () => {
 
-    // --- Page Loader ---
+    // --- Loader ---
     const loader = document.getElementById('page-loader');
     if (loader) {
-        window.addEventListener('load', () => {
-            setTimeout(() => loader.classList.add('hidden'), 600);
-        });
-        setTimeout(() => loader.classList.add('hidden'), 3000);
+        const hide = () => loader.classList.add('hidden');
+        window.addEventListener('load', () => setTimeout(hide, 500));
+        setTimeout(hide, 2500);
     }
 
     // --- Sticky Nav ---
     const nav = document.getElementById('main-nav');
     if (nav) {
-        const onScroll = () => {
-            nav.classList.toggle('scrolled', window.scrollY > 50);
-        };
-        window.addEventListener('scroll', onScroll, { passive: true });
-        onScroll();
+        const check = () => nav.classList.toggle('scrolled', window.scrollY > 60);
+        window.addEventListener('scroll', check, { passive: true });
+        check();
     }
 
-    // --- Hamburger Menu ---
-    const hamburger = document.getElementById('hamburger');
-    const mobileMenu = document.getElementById('mobile-menu');
-    if (hamburger && mobileMenu) {
-        hamburger.addEventListener('click', () => {
-            hamburger.classList.toggle('active');
-            mobileMenu.classList.toggle('open');
+    // --- Hamburger ---
+    const burger = document.getElementById('hamburger');
+    const mobile = document.getElementById('mobile-menu');
+    if (burger && mobile) {
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            mobile.classList.toggle('open');
+            document.body.style.overflow = mobile.classList.contains('open') ? 'hidden' : '';
         });
-
-        mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                hamburger.classList.remove('active');
-                mobileMenu.classList.remove('open');
-            });
-        });
+        mobile.querySelectorAll('a').forEach(a =>
+            a.addEventListener('click', () => {
+                burger.classList.remove('active');
+                mobile.classList.remove('open');
+                document.body.style.overflow = '';
+            })
+        );
     }
 
     // --- Scroll Reveal ---
     const reveals = document.querySelectorAll('.reveal');
-    if (reveals.length > 0) {
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
+    if (reveals.length) {
+        const obs = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                    obs.unobserve(e.target);
                 }
             });
-        }, {
-            threshold: 0.1,
-            rootMargin: '0px 0px -40px 0px'
-        });
-
-        reveals.forEach(el => observer.observe(el));
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(el => obs.observe(el));
     }
 
-    // --- Pizza Overlay (Menu page) ---
+    // --- Menu Card Overlay ---
     const cards = document.querySelectorAll('.menu-card');
     const overlay = document.getElementById('pizza-overlay');
     const details = document.getElementById('pizza-details');
     const closeBtn = document.getElementById('close-overlay');
 
-    if (cards.length > 0 && overlay && details) {
+    if (cards.length && overlay && details) {
         cards.forEach(card => {
             card.addEventListener('click', () => {
-                const title = card.dataset.title || card.querySelector('h3')?.innerText || '';
-                const desc = card.dataset.desc || card.querySelector('p')?.innerText || '';
-                const imgSrc = card.dataset.img || card.querySelector('img')?.src || '';
-
-                details.innerHTML = `
-                    <img src="${imgSrc}" alt="${title}" class="overlay-pizza-img">
-                    <h4>${title}</h4>
-                    <p>${desc}</p>
-                `;
-
+                const t = card.dataset.title || card.querySelector('h3')?.textContent || '';
+                const d = card.dataset.desc || card.querySelector('p')?.textContent || '';
+                const src = card.dataset.img || card.querySelector('img')?.src || '';
+                details.innerHTML =
+                    '<img src="' + src + '" alt="' + t + '" class="overlay-pizza-img">' +
+                    '<h4>' + t + '</h4>' +
+                    '<p>' + d + '</p>';
                 overlay.style.display = 'flex';
-                requestAnimationFrame(() => {
-                    overlay.classList.add('show');
-                });
+                requestAnimationFrame(() => overlay.classList.add('show'));
             });
         });
 
-        const closeOverlay = () => {
+        const close = () => {
             overlay.classList.remove('show');
-            setTimeout(() => {
-                overlay.style.display = 'none';
-            }, 300);
+            setTimeout(() => overlay.style.display = 'none', 350);
         };
 
-        if (closeBtn) {
-            closeBtn.addEventListener('click', closeOverlay);
-        }
-
-        overlay.addEventListener('click', (e) => {
-            if (e.target === overlay) {
-                closeOverlay();
-            }
-        });
-
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && overlay.classList.contains('show')) {
-                closeOverlay();
-            }
+        if (closeBtn) closeBtn.addEventListener('click', close);
+        overlay.addEventListener('click', e => { if (e.target === overlay) close(); });
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && overlay.classList.contains('show')) close();
         });
     }
 
-    // --- Smooth anchor scroll (for any # links) ---
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', (e) => {
-            const target = document.querySelector(anchor.getAttribute('href'));
-            if (target) {
-                e.preventDefault();
-                target.scrollIntoView({ behavior: 'smooth' });
-            }
+    // --- Smooth anchor scroll ---
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+            const target = document.querySelector(a.getAttribute('href'));
+            if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
         });
     });
 
